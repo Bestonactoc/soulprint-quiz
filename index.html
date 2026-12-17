@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chakra Aligned Soul Print: Your Questions</title>
+<meta name="claude:search" content="A gentle step-by-step questionnaire for the Chakra Aligned Soul Print: 21 chakra statements rated from rarely to almost always, three short personal questions, birth details for a chart, and a name and email. Ivory, rose and gold, one question at a time with a progress bar, ending in a thank-you screen. Like a spiritual intake form or chakra quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ivory:#FBF7F0;--rose:#B22234;--gold:#C9A84C;--umber:#5C4436;--espresso:#2C1F16;--line:rgba(201,168,76,.4)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ivory);color:var(--umber);font:17px/1.6 "Nunito",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;color:var(--espresso);font-weight:600;line-height:1.15;margin:0 0 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--espresso);padding:16px 20px;display:flex;align-items:center;gap:12px}
+.be{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;font:600 17px "Cormorant Garamond",serif;color:var(--gold);flex:none}
+header b{font:600 19px "Cormorant Garamond",serif;color:var(--ivory)}
+header span{margin-left:auto;font-size:13px;color:rgba(251,247,240,.75)}
+.prog{height:5px;background:rgba(201,168,76,.25)}.prog div{height:100%;width:0;background:var(--gold);transition:width .3s}
+main{flex:1;display:flex;align-items:flex-start;justify-content:center;padding:clamp(28px,7vh,70px) 20px 50px}
+.step{width:100%;max-width:640px;display:none;animation:in .3s ease}.step.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kick{font-size:14px;font-weight:700;color:var(--rose);margin-bottom:8px}
+h1{font-size:clamp(34px,6vw,48px)}
+h1 em{font-family:"Pinyon Script",cursive;font-style:normal;font-weight:400;color:var(--gold)}
+h2{font-size:clamp(26px,4.5vw,34px)}
+p{margin:0 0 14px}
+.scale{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+.scale button{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:54px;padding:12px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:600 16.5px "Nunito",sans-serif;color:var(--espresso);cursor:pointer}
+.scale button i{font-style:normal;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--umber);flex:none}
+.scale button:hover{border-color:var(--gold)}
+.scale button.sel{border-color:var(--rose);background:rgba(178,34,52,.06)}.scale button.sel i{background:var(--rose);border-color:var(--rose);color:#fff}
+.scale button:focus-visible,.btn:focus-visible,input:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:2px}
+label{display:block;font:600 20px "Cormorant Garamond",serif;color:var(--espresso);margin:18px 0 6px}
+.hint{font-size:14px;color:var(--umber);margin:-2px 0 8px}
+input,textarea{width:100%;font:16px/1.5 "Nunito",sans-serif;color:var(--espresso);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px}
+textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check{display:flex;gap:10px;align-items:center;font-size:15px;margin-top:8px;font-family:"Nunito",sans-serif;font-weight:400;color:var(--umber)}
+.check input{width:20px;height:20px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:28px}
+.btn{font:700 16px "Nunito",sans-serif;min-height:48px;padding:12px 24px;border-radius:10px;border:1.5px solid var(--espresso);background:var(--espresso);color:var(--ivory);cursor:pointer}
+.btn.rose{background:var(--rose);border-color:var(--rose)}
+.btn.ghost{background:transparent;color:var(--espresso)}
+.btn[disabled]{opacity:.4;cursor:default}
+.err{color:var(--rose);font-size:14.5px;font-weight:600;min-height:20px;margin-top:10px}
+.note{font-size:14px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.sig{font-family:"Pinyon Script",cursive;font-size:36px;color:var(--rose)}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="be" aria-hidden="true">BE</div><b>Chakra Aligned Soul Print</b><span id="count"></span></header>
+<div class="prog"><div id="bar"></div></div>
+<main>
+
+<section class="step on" id="s-welcome">
+  <div class="kick">Welcome</div>
+  <h1>Your <em>Soul Print</em> begins here.</h1>
+  <p>Each of us carries a sacred archetype, a part of us that holds both our greatest gift and the story we're here to heal.</p>
+  <p>Take a breath, get comfortable, and answer from your heart, not from who you think you should be. There are no right or wrong answers.</p>
+  <p>It takes about 10 minutes: 21 short statements, three questions about your life right now, and your birth details so I can read your chart. Then I'll create your Soul Print personally, just for you.</p>
+  <div class="nav"><span></span><button class="btn rose" type="button" id="start">Begin</button></div>
+  <p class="note">This is for self-reflection, not a diagnosis. Go gently.</p>
+</section>
+
+<section class="step" id="s-q">
+  <div class="kick" id="q-kick"></div>
+  <h2 id="q-text"></h2>
+  <p style="margin:0">How true is this for you?</p>
+  <div class="scale" id="scale"></div>
+  <div class="nav"><button class="btn ghost" type="button" id="q-back">Back</button><span></span></div>
+</section>
+
+<section class="step" id="s-life">
+  <div class="kick">About you</div>
+  <h2>Tell me a little about where you are.</h2>
+  <label for="f-now">What's happening in your life right now that brought you here?</label>
+  <textarea id="f-now"></textarea>
+  <label for="f-tried">What have you already tried, and where did it fall short?</label>
+  <textarea id="f-tried"></textarea>
+  <label for="f-hope">What are you hoping for?</label>
+  <textarea id="f-hope"></textarea>
+  <div class="err" id="e-life"></div>
+  <div class="nav"><button class="btn ghost" type="button" data-back="s-q">Back</button><button class="btn" type="button" id="life-next">Next</button></div>
+</section>
+
+<section class="step" id="s-birth">
+  <div class="kick">Your chart</div>
+  <h2>When and where you were born.</h2>
+  <p>Your birth details let me read your chart, which shows how your energy is built to work. It makes your Soul Print truly yours.</p>
+  <div class="row">
+    <div><label for="f-date">Birth date</label><input type="date" id="f-date"></div>
+    <div><label for="f-time">Birth time</label><input type="time" id="f-time"></div>
+  </div>
+  <label class="check"><input type="checkbox" id="f-notime"> I don't know my exact birth time</label>
+  <p class="hint" style="margin-top:6px">Your birth certificate usually shows it. A close guess is better than none, and I'll let you know if it matters.</p>
+  <label for="f-place">Birth city and country</label>
+  <input type="text" id="f-place" placeholder="City, state or region, country" autocomplete="off">
+  <div class="err" id="e-birth"></div>
+  <div class="nav"><button class="btn ghost" type="button" data-back="s-life">Back</button><button class="btn" type="button" id="birth-next">Next</button></div>
+</section>
+
+<section class="step" id="s-you">
+  <div class="kick">Almost done</div>
+  <h2>Where should I send your Soul Print?</h2>
+  <div class="row">
+    <div><label for="f-first">First name</label><input type="text" id="f-first" autocomplete="given-name"></div>
+    <div><label for="f-last">Last name</label><input type="text" id="f-last" autocomplete="family-name"></div>
+  </div>
+  <label for="f-email">Email</label>
+  <input type="email" id="f-email" autocomplete="email">
+  <div class="err" id="e-you"></div>
+  <div class="nav"><button class="btn ghost" type="button" data-back="s-birth">Back</button><button class="btn rose" type="button" id="send">Send my answers</button></div>
+  <p class="note">Your answers go only to me, Bessie, and are used only to create your Soul Print.</p>
+</section>
+
+<section class="step" id="s-done">
+  <div class="kick">Thank you</div>
+  <h1>Your answers are <em>with me.</em></h1>
+  <p id="done-msg"></p>
+  <p>Until then, be gentle with yourself. Simply taking time to answer these questions is an act of love for yourself.</p>
+  <div class="sig">With love, Bessie</div>
+</section>
+
+<section class="step" id="s-fail">
+  <div class="kick">Something went wrong</div>
+  <h2>Your answers didn't send.</h2>
+  <p>Please check your internet connection and try again. Your answers are still here.</p>
+  <div class="nav"><button class="btn ghost" type="button" data-back="s-you">Back</button><button class="btn rose" type="button" id="retry">Try again</button></div>
+  <p class="note" id="fail-note"></p>
+</section>
+
+</main>
+
+<script>
+{
+/* ============ SETTINGS: Bessie, change these if you need to ============ */
+const SEND_TO = "bessie@bewithbessie.com";  /* where the answers are emailed */
+const DAYS = "a few days";                  /* how soon she'll hear from you */
+/* ====================================================================== */
+
+const Q=[
+ ["root","I feel like I have to handle everything on my own."],
+ ["root","Even when I have time to rest, my body stays on alert, braced for what might go wrong."],
+ ["root","It's hard for me to let my partner, or the people close to me, take care of me."],
+ ["sacral","I hold back my feelings because I worry they'll be “too much.”"],
+ ["sacral","I rarely make time for things that bring me pleasure, play, or creativity."],
+ ["sacral","In my relationship, I find it hard to fully relax into closeness and intimacy."],
+ ["solar","I say yes to keep the peace, even when I want to say no."],
+ ["solar","I make myself smaller so others feel comfortable."],
+ ["solar","In my relationship, I put my own needs aside to avoid conflict."],
+ ["heart","It's easier for me to give love than to receive it."],
+ ["heart","I feel I have to earn love by being helpful, good, or needed."],
+ ["heart","I give so much in my relationships that I end up feeling drained or quietly resentful."],
+ ["throat","I say “I'm fine” when I'm not."],
+ ["throat","I hold back what I really think because I'm afraid of how others will react."],
+ ["throat","I find it hard to tell my partner what I need."],
+ ["thirdeye","I second-guess my gut feelings."],
+ ["thirdeye","I ask others what I should do before I check in with myself."],
+ ["thirdeye","Looking back, I've ignored warning signs in relationships that I sensed early on."],
+ ["crown","I feel disconnected from Spirit or something greater than myself."],
+ ["crown","I feel alone on my spiritual path, as if I'm searching but not finding."],
+ ["crown","I look to my partner or others to fill an emptiness inside me."]
+];
+const NAMES={root:"Root (The Guardian)",sacral:"Sacral (The Muse)",solar:"Solar Plexus (The Sovereign)",heart:"Heart (The Beloved)",throat:"Throat (The Storyteller)",thirdeye:"Third Eye (The Seer)",crown:"Crown (The Mystic)"};
+const ORDER=["root","sacral","solar","heart","throat","thirdeye","crown"];
+const SCALE=["Rarely or never","Once in a while","Sometimes","Often","Almost always"];
+const $=id=>document.getElementById(id);
+/* shuffle so the three statements for one chakra are spread out */
+const idx=Q.map((_,i)=>i);for(let i=idx.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]]}
+const ans=new Array(Q.length).fill(0);let qi=0;
+const TOTAL=Q.length+4;
+function prog(n){$("bar").style.width=Math.round(n/TOTAL*100)+"%"}
+function show(id){document.querySelectorAll(".step").forEach(s=>s.classList.toggle("on",s.id===id));window.scrollTo(0,0);
+  $("count").textContent=id==="s-q"?"Statement "+(qi+1)+" of "+Q.length:id==="s-life"?"About you":id==="s-birth"?"Your chart":id==="s-you"?"Last step":"";
+  prog(id==="s-welcome"?0:id==="s-q"?qi+1:id==="s-life"?Q.length+1:id==="s-birth"?Q.length+2:id==="s-you"?Q.length+3:TOTAL)}
+function renderQ(){
+  const k=idx[qi];$("q-kick").textContent="Statement "+(qi+1)+" of "+Q.length;$("q-text").textContent=Q[k][1];
+  $("scale").innerHTML=SCALE.map((s,i)=>'<button type="button" data-v="'+(i+1)+'"'+(ans[k]===i+1?' class="sel"':'')+'><i>'+(i+1)+'</i>'+s+'</button>').join("");
+  $("scale").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ans[k]=+b.dataset.v;b.classList.add("sel");setTimeout(()=>{if(qi<Q.length-1){qi++;renderQ();show("s-q")}else show("s-life")},180)}));
+}
+$("start").addEventListener("click",()=>{qi=0;renderQ();show("s-q")});
+$("q-back").addEventListener("click",()=>{if(qi>0){qi--;renderQ();show("s-q")}else show("s-welcome")});
+document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",()=>{const t=b.dataset.back;if(t==="s-q"){qi=Q.length-1;renderQ()}show(t)}));
+$("life-next").addEventListener("click",()=>{if(!$("f-now").value.trim()){$("e-life").textContent="Please share a few words about what's happening for you right now.";return}$("e-life").textContent="";show("s-birth")});
+$("f-notime").addEventListener("change",()=>{$("f-time").disabled=$("f-notime").checked});
+$("birth-next").addEventListener("click",()=>{if(!$("f-date").value||!$("f-place").value.trim()||(!$("f-time").value&&!$("f-notime").checked)){$("e-birth").textContent="Please add your birth date, time (or tick that you don't know it) and city.";return}$("e-birth").textContent="";show("s-you")});
+
+function build(){
+  const sc={};ORDER.forEach(k=>sc[k]=0);Q.forEach((q,i)=>sc[q[0]]+=ans[i]);
+  let hi="root",lo="root";ORDER.forEach(k=>{if(sc[k]>sc[hi])hi=k;if(sc[k]<sc[lo])lo=k});
+  const first=$("f-first").value.trim(),last=$("f-last").value.trim(),email=$("f-email").value.trim();
+  const time=$("f-notime").checked?"Unknown":$("f-time").value;
+  const L=[];
+  L.push("NEW SOUL PRINT CLIENT");
+  L.push("Name: "+first+" "+last,"Email: "+email,"Submitted: "+new Date().toLocaleString());
+  L.push("","BIRTH DETAILS (for her chart)","Birth date: "+$("f-date").value,"Birth time: "+time,"Birth place: "+$("f-place").value.trim());
+  L.push("","CHAKRA SCORES (3 to 15)");ORDER.forEach(k=>L.push(NAMES[k]+": "+sc[k]));
+  L.push("Highest (rising archetype): "+NAMES[hi],"Lowest (soul gift): "+NAMES[lo]);
+  L.push("","HER WORDS","What's happening in your life right now? "+$("f-now").value.trim(),"What have you already tried? "+($("f-tried").value.trim()||"(left blank)"),"What are you hoping for? "+($("f-hope").value.trim()||"(left blank)"));
+  L.push("","ALL 21 ANSWERS (1 = rarely or never, 5 = almost always)");Q.forEach((q,i)=>L.push((i+1)+". ["+NAMES[q[0]].split(" (")[0]+"] "+q[1]+" = "+ans[i]));
+  return {first,last,email,text:L.join("\n")};
+}
+async function send(){
+  const first=$("f-first").value.trim(),email=$("f-email").value.trim();
+  if(!first||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){$("e-you").textContent="Please add your first name and a valid email.";return}
+  $("e-you").textContent="";const b=build();$("send").disabled=true;$("send").textContent="Sending...";
+  try{
+    const r=await fetch("https://formsubmit.co/ajax/"+SEND_TO,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify({_subject:"New Soul Print answers: "+b.first+" "+b.last,_template:"box",_captcha:"false",name:b.first+" "+b.last,email:b.email,_replyto:b.email,"Soul Print answers":b.text})});
+    if(!r.ok)throw new Error("status "+r.status);
+    $("done-msg").textContent="Thank you, "+b.first+". I'll read every word and create your Chakra Aligned Soul Print just for you. You'll hear from me at "+b.email+" within "+DAYS+".";
+    show("s-done");
+  }catch(e){$("fail-note").textContent="If it still won't send, email your answers to "+SEND_TO+" and I'll take it from there.";show("s-fail")}
+  finally{$("send").disabled=false;$("send").textContent="Send my answers"}
+}
+$("send").addEventListener("click",send);$("retry").addEventListener("click",send);
+show("s-welcome");
+}
+</script>
+</body>
+</html>
